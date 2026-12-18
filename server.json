@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ZhangPerry/slopguard",
+  "title": "SlopGuard — Landing Page AI-Slop & Web Polish Auditor",
+  "description": "Audit landing pages for AI-slop gradients, buzzwords, mobile overflow, and SEO gaps via MCP.",
+  "websiteUrl": "https://zhangperry.github.io/slopguard/",
+  "repository": {
+    "url": "https://github.com/ZhangPerry/slopguard-apify-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://huanxi12301--slopguard-mcp-auditor.apify.actor/mcp"
+    }
+  ]
+}
