@@ -1,0 +1,14 @@
+{
+  "actorSpecification": 1,
+  "name": "slopguard-mcp-auditor",
+  "title": "SlopGuard — Landing Page AI-Slop, UX Polish & SEO Auditor (MCP Server)",
+  "description": "Hosted Standby MCP Server & batch auditor that scores any landing page URL or HTML snippet for generic AI purple gradients, buzzword clichés, emoji spam, mobile overflow traps, readability, and OpenGraph SEO — returning a prioritized JSON report and 1-click Cursor/Claude fix prompt in under 5 seconds.",
+  "version": "0.0",
+  "meta": {
+    "templateId": "js-mcp-standby"
+  },
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile"
+}

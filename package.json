@@ -1,0 +1,18 @@
+{
+  "name": "slopguard-apify-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "SlopGuard Hosted MCP Server & Landing Page AI-Slop Auditor on Apify (Standby Mode + Pay-Per-Event).",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "node src/main.mjs",
+    "test": "node test/test.mjs"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

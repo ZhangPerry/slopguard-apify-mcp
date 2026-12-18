@@ -1,0 +1,32 @@
+{
+  "title": "SlopGuard Landing Page Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Landing Page URLs to Audit",
+      "type": "array",
+      "description": "Public HTTP/HTTPS landing page URLs to audit for AI-slop aesthetics, cliché copy, mobile traps, readability, and SEO metadata.",
+      "editor": "stringList",
+      "prefill": [
+        "https://zhangperry.github.io/cleansheet-saas-template/",
+        "https://linear.app",
+        "https://stripe.com"
+      ]
+    },
+    "htmlSnippet": {
+      "title": "Optional Raw HTML Snippet",
+      "type": "string",
+      "description": "Optionally audit a raw HTML snippet directly before deploying.",
+      "editor": "textarea"
+    },
+    "timeoutMs": {
+      "title": "Per-URL Fetch Timeout (ms)",
+      "type": "integer",
+      "description": "Timeout per URL fetch in milliseconds (3000-20000).",
+      "default": 10000,
+      "minimum": 3000,
+      "maximum": 20000
+    }
+  }
+}

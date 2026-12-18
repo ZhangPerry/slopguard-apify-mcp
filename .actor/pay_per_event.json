@@ -1,0 +1,16 @@
+[
+  {
+    "audit-landing-page": {
+      "eventTitle": "Landing Page AI-Slop & Polish Audit",
+      "eventDescription": "Full visual boilerplate, AI buzzword, mobile overflow, readability, and OpenGraph SEO audit of one public URL or HTML snippet with a 1-click fix prompt.",
+      "eventPriceUsd": 0.03
+    }
+  },
+  {
+    "actor-start": {
+      "eventTitle": "Actor Start",
+      "eventDescription": "Standard batch run initialization event (waived during Standby MCP calls).",
+      "eventPriceUsd": 0.005
+    }
+  }
+]
